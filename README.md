@@ -427,3 +427,12 @@ For questions, issues, or contributions:
 
 - **Bounty payout address (Base / EVM):** `0x96eE7904BdCd8a82c71B4FFc3362C96b1Aae03e0`
 - **Bounty payout address (Stellar / Soroban):** `GCTRCN2H6EVVRQH4MKHVWMTY2SPC4ZTRHQZQOSKF5PXFRA4TNDGGF4VL`
+
+## Issues Resolved
+
+This release addresses the following issues:
+
+- #1879 — Report and comparison format compatibility
+- #1877 — PostgreSQL role bootstrap and least privilege documentation
+- #1876 — Stable artifact name in CI frontend job
+- #1875 — Deterministic repository link checking in CI
